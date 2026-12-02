@@ -9,17 +9,17 @@
   },
   "h320": {
     "label": "H320",
-    "qty": 6062,
+    "qty": 6063,
     "milestone": 6000,
-    "text": "6,062대",
+    "text": "6,063대",
     "milestone_text": "6,000대 돌파",
     "updated_at": "2026-12-02"
   },
   "d30s": {
     "label": "D30S 라벨프린터",
-    "qty": 97216,
+    "qty": 97217,
     "milestone": 97200,
-    "text": "97,216대",
+    "text": "97,217대",
     "milestone_text": "97,200대 돌파",
     "updated_at": "2026-12-02"
   },
@@ -41,9 +41,9 @@
   },
   "d30slabel": {
     "label": "D30S 라벨테이프",
-    "qty": 160865,
+    "qty": 160867,
     "milestone": 160800,
-    "text": "160,865롤",
+    "text": "160,867롤",
     "milestone_text": "160,800롤 돌파",
     "updated_at": "2026-12-02"
   }
