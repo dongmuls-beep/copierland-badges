@@ -5,7 +5,7 @@
     "milestone": 18100,
     "text": "18,114대",
     "milestone_text": "18,100대 돌파",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   },
   "h320": {
     "label": "H320",
@@ -13,38 +13,38 @@
     "milestone": 6000,
     "text": "6,070대",
     "milestone_text": "6,000대 돌파",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   },
   "d30s": {
     "label": "D30S 라벨프린터",
-    "qty": 97223,
+    "qty": 97229,
     "milestone": 97200,
-    "text": "97,223대",
+    "text": "97,229대",
     "milestone_text": "97,200대 돌파",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   },
   "ne950": {
     "label": "NE950 스탠딩데스크",
-    "qty": 6384,
+    "qty": 6390,
     "milestone": 6300,
-    "text": "6,384대",
+    "text": "6,390대",
     "milestone_text": "6,300대 돌파",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   },
   "h230": {
     "label": "H230 코팅기",
-    "qty": 5043,
+    "qty": 5045,
     "milestone": 5000,
-    "text": "5,043개",
+    "text": "5,045개",
     "milestone_text": "5,000개 돌파",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   },
   "d30slabel": {
     "label": "D30S 라벨테이프",
-    "qty": 160909,
+    "qty": 160922,
     "milestone": 160900,
-    "text": "160,909롤",
+    "text": "160,922롤",
     "milestone_text": "160,900롤 돌파",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   }
 }
