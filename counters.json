@@ -9,25 +9,25 @@
   },
   "h320": {
     "label": "H320",
-    "qty": 6106,
+    "qty": 6105,
     "milestone": 6100,
-    "text": "6,106대",
+    "text": "6,105대",
     "milestone_text": "6,100대 돌파",
     "updated_at": "2026-12-10"
   },
   "d30s": {
     "label": "D30S 라벨프린터",
-    "qty": 97279,
+    "qty": 97281,
     "milestone": 97200,
-    "text": "97,279대",
+    "text": "97,281대",
     "milestone_text": "97,200대 돌파",
     "updated_at": "2026-12-10"
   },
   "ne950": {
     "label": "NE950 스탠딩데스크",
-    "qty": 6528,
+    "qty": 6535,
     "milestone": 6500,
-    "text": "6,528대",
+    "text": "6,535대",
     "milestone_text": "6,500대 돌파",
     "updated_at": "2026-12-10"
   },
@@ -41,9 +41,9 @@
   },
   "d30slabel": {
     "label": "D30S 라벨테이프",
-    "qty": 161168,
+    "qty": 161180,
     "milestone": 161100,
-    "text": "161,168롤",
+    "text": "161,180롤",
     "milestone_text": "161,100롤 돌파",
     "updated_at": "2026-12-10"
   }
