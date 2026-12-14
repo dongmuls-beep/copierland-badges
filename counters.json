@@ -1,9 +1,9 @@
 {
   "sc-3435": {
     "label": "SC-3435",
-    "qty": 18657,
+    "qty": 18658,
     "milestone": 18600,
-    "text": "18,657대",
+    "text": "18,658대",
     "milestone_text": "18,600대 돌파",
     "updated_at": "2026-12-14"
   },
@@ -17,18 +17,18 @@
   },
   "d30s": {
     "label": "D30S 라벨프린터",
-    "qty": 97310,
+    "qty": 97316,
     "milestone": 97300,
-    "text": "97,310대",
+    "text": "97,316대",
     "milestone_text": "97,300대 돌파",
     "updated_at": "2026-12-14"
   },
   "ne950": {
     "label": "NE950 스탠딩데스크",
-    "qty": 6997,
-    "milestone": 6900,
-    "text": "6,997대",
-    "milestone_text": "6,900대 돌파",
+    "qty": 7000,
+    "milestone": 7000,
+    "text": "7,000대",
+    "milestone_text": "7,000대 돌파",
     "updated_at": "2026-12-14"
   },
   "h230": {
