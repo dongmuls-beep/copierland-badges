@@ -1,9 +1,9 @@
 {
   "sc-3435": {
     "label": "SC-3435",
-    "qty": 18691,
+    "qty": 18692,
     "milestone": 18600,
-    "text": "18,691대",
+    "text": "18,692대",
     "milestone_text": "18,600대 돌파",
     "updated_at": "2026-12-17"
   },
@@ -33,9 +33,9 @@
   },
   "h230": {
     "label": "H230 코팅기",
-    "qty": 5152,
+    "qty": 5151,
     "milestone": 5100,
-    "text": "5,152개",
+    "text": "5,151개",
     "milestone_text": "5,100개 돌파",
     "updated_at": "2026-12-17"
   },
