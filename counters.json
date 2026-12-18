@@ -1,9 +1,9 @@
 {
   "sc-3435": {
     "label": "SC-3435",
-    "qty": 18702,
+    "qty": 18703,
     "milestone": 18700,
-    "text": "18,702대",
+    "text": "18,703대",
     "milestone_text": "18,700대 돌파",
     "updated_at": "2026-12-18"
   },
@@ -25,10 +25,10 @@
   },
   "ne950": {
     "label": "NE950 스탠딩데스크",
-    "qty": 7081,
-    "milestone": 7000,
-    "text": "7,081대",
-    "milestone_text": "7,000대 돌파",
+    "qty": 7108,
+    "milestone": 7100,
+    "text": "7,108대",
+    "milestone_text": "7,100대 돌파",
     "updated_at": "2026-12-18"
   },
   "h230": {
