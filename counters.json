@@ -25,17 +25,17 @@
   },
   "ne950": {
     "label": "NE950 스탠딩데스크",
-    "qty": 7112,
+    "qty": 7128,
     "milestone": 7100,
-    "text": "7,112대",
+    "text": "7,128대",
     "milestone_text": "7,100대 돌파",
     "updated_at": "2026-12-21"
   },
   "h230": {
     "label": "H230 코팅기",
-    "qty": 5172,
+    "qty": 5173,
     "milestone": 5100,
-    "text": "5,172개",
+    "text": "5,173개",
     "milestone_text": "5,100개 돌파",
     "updated_at": "2026-12-21"
   },
