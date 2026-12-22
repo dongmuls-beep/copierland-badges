@@ -25,9 +25,9 @@
   },
   "ne950": {
     "label": "NE950 스탠딩데스크",
-    "qty": 7152,
+    "qty": 7158,
     "milestone": 7100,
-    "text": "7,152대",
+    "text": "7,158대",
     "milestone_text": "7,100대 돌파",
     "updated_at": "2026-12-22"
   },
@@ -41,9 +41,9 @@
   },
   "d30slabel": {
     "label": "D30S 라벨테이프",
-    "qty": 161667,
+    "qty": 161672,
     "milestone": 161600,
-    "text": "161,667롤",
+    "text": "161,672롤",
     "milestone_text": "161,600롤 돌파",
     "updated_at": "2026-12-22"
   }
