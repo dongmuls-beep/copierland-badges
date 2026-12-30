@@ -9,9 +9,9 @@
   },
   "h320": {
     "label": "H320",
-    "qty": 6221,
+    "qty": 6222,
     "milestone": 6200,
-    "text": "6,221대",
+    "text": "6,222대",
     "milestone_text": "6,200대 돌파",
     "updated_at": "2026-12-30"
   },
@@ -25,9 +25,9 @@
   },
   "ne950": {
     "label": "NE950 스탠딩데스크",
-    "qty": 7274,
+    "qty": 7276,
     "milestone": 7200,
-    "text": "7,274대",
+    "text": "7,276대",
     "milestone_text": "7,200대 돌파",
     "updated_at": "2026-12-30"
   },
